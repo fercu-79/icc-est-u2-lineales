@@ -116,10 +116,10 @@ public class StackEjemplos {
                     return;
                 }
 
-                char opening = stack.pop();
-                if ((opening == '(' && ch != ')')
-                        || (opening == '[' && ch != ']')
-                        || (opening == '{' && ch != '}')) {
+                char apertura = stack.pop();
+                if ((apertura == '(' && ch != ')')
+                        || (apertura == '[' && ch != ']')
+                        || (apertura == '{' && ch != '}')) {
                     System.out.println("Valido -> FALSE");
                     return;
                 }
