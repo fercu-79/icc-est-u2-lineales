@@ -104,18 +104,27 @@ public class StackEjemplos {
         // ([a] + {a+b}) -> TRUE
         // ([a + {a+b}) -> FALSE
 
-        String c = "() []";
+        // Ejemplo prueba inicial
+        String c = "(a+b)";
+        // Guarda solo los simbolos de apertura, en una estructura de pila 
         Stack<Character> stack = new Stack<>();
 
+        // Detecta cierres sobrantes o mal emparejados, cortandolo con return
+        // Recorre toda la cadena de tipo carácter
+        // Con el c.toCharArray convierto una cadena de texto a un arreglo de caracteres
         for (char ch : c.toCharArray()) {
             if (ch == '(' || ch == '[' || ch == '{') {
-                stack.push(ch);
+                // Guarda en la pila cualquier simbolo de apertura
+                stack .push(ch);
             } else if (ch == ')' || ch == ']' || ch == '}') {
+                // Pila vacia al encontrar un cierre
+                // Cuando esta vacio, pero solo hay uno de cierre sin apertura previa
+                // -> invalido (FALSE)
                 if (stack.isEmpty()) {
                     System.out.println("Valido -> FALSE");
                     return;
                 }
-
+                // Saca la ultima apertura para comprobar si coincide con el cierre actual
                 char apertura = stack.pop();
                 if ((apertura == '(' && ch != ')')
                         || (apertura == '[' && ch != ']')
@@ -125,7 +134,11 @@ public class StackEjemplos {
                 }
             }
         }
-
+        // Detecta si sobraron aperturas sin cerrar
+        // Pila vacia al acabar toda la cadena
+        // Con un condicional ternario, pregunto:
+        // Si está vacio -> SI está balanceado -> Válido (TRUE)
+        // SI está lleno -> NO está balanceado -> Inválido (FALSE)
         System.out.println("Valido -> " + (stack.isEmpty() ? "TRUE" : "FALSE"));
     }
 }
