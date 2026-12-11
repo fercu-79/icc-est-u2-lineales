@@ -104,7 +104,7 @@ public class StackEjemplos {
         // ([a] + {a+b}) -> TRUE
         // ([a + {a+b}) -> FALSE
 
-        // Ejemplo prueba inicial
+        // Ejemplo prueba inicial 1 de 7
         String c = "(a+b)";
         // Guarda solo los simbolos de apertura, en una estructura de pila 
         Stack<Character> stack = new Stack<>();
