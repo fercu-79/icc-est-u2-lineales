@@ -73,7 +73,7 @@ Implementaciones en `scr/stacks/demos/` coordinar por `StacksDemos` e invocadas 
 - **`StackDemo1.java`**: Validación de delimitadores.
 - **`StackDemo2.java`**: Inversión del orden de palabras.
 - **`StackDemo3.java`**: Evalución de expresiones posfijas.
-<!-- - **`StacksDemos.java`**: Clase coordinadora que ejecuta `run()` de cada demostración desde su constructor. -->
+- **`StacksDemos.java`**: Clase coordinadora que ejecuta `run()` de cada demostración desde su constructor.
 
 ## Material de referencia
 
