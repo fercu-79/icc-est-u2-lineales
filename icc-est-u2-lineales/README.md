@@ -21,12 +21,13 @@ src/
 │   ├── demos/
 │   │   ├── StacksDemos.java
 │   │   ├── StackDemo1.java
-│   │   └── ...
+        ├── StackDemo2.java
+│   │   └── StackDemo3.java
 │   └── exercises/
 │       ├── StacksEjercicios.java
 │       ├── StackEjercicio1.java
 │       └── ...
-
+└── .gitignore
 ```
 
 ## Componentes
@@ -63,7 +64,16 @@ public record Person(int id, String name, int age) {}
 
 [Diagrama UML de Persona]
 
-![alt text](../assets/image.png)
+![alt text](assets/image.png)
+
+## Demostraciones Guiadas
+
+Implementaciones en `scr/stacks/demos/` coordinar por `StacksDemos` e invocadas desde `App`: 
+
+- **`StackDemo1.java`**: Validación de delimitadores.
+- **`StackDemo2.java`**: Inversión del orden de palabras.
+- **`StackDemo3.java`**: Evalución de expresiones posfijas.
+<!-- - **`StacksDemos.java`**: Clase coordinadora que ejecuta `run()` de cada demostración desde su constructor. -->
 
 ## Material de referencia
 
