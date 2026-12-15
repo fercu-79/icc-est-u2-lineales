@@ -1,7 +1,7 @@
-import lineales.StackEjemplos;
+import stacks.StacksEjemplos;
 
 public class App {
     public static void main(String[] args) throws Exception {
-        StackEjemplos stackEjemplos = new StackEjemplos();
+        StacksEjemplos stackEjemplos = new StacksEjemplos();
     }
 }

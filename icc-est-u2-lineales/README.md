@@ -1,5 +1,70 @@
-## Practica 2 - Unidad 2
+# Estructuras de datos lineales
 
-10/12/2026
+**Proyecto:** `icc-est-u2-lineales`  
+**Integrante:** Fernanda Cueva Maldonado.
 
-## Stacks - Pilas
+## Descripción
+
+Proyecto de implementación de estructuras de datos lineales en Java.
+Organiza ejemplos, demostraciones guiadas y ejercicios prácticos de
+pilas (stacks).
+
+## Organización del proyecto
+
+```text
+src/
+├── App.java
+├── models/
+│   └── Persona.java
+├── stacks/
+│   ├── StacksEjemplos.java
+│   ├── demos/
+│   │   ├── StacksDemos.java
+│   │   ├── StackDemo1.java
+│   │   └── ...
+│   └── exercises/
+│       ├── StacksEjercicios.java
+│       ├── StackEjercicio1.java
+│       └── ...
+
+```
+
+## Componentes
+
+| Componente | Responsabilidad |
+|---|---|
+| `App.java` | Punto de entrada del proyecto. |
+| `models/` | Modelos de datos compartidos. |
+| `stacks/` | Implementaciones y aplicaciones de pilas. |
+| `demos/` | Demostraciones guiadas del material teórico. |
+| `exercises/` | Soluciones de ejercicios prácticos. |
+| `*Ejemplos.java` | Ejemplos desarrollados en clase. |
+| `*Demos.java` | Coordinación de las demostraciones. |
+| `*Ejercicios.java` | Coordinación de los ejercicios. |
+
+## Ejecución
+
+`App.java` constituye el único punto de entrada del proyecto.
+
+Las clases coordinadoras ejecutan los ejemplos, demostraciones
+y ejercicios correspondientes a cada estructura de datos.
+
+Cada demostración y ejercicio se implementa en un archivo
+independiente, sin definir métodos `main` adicionales.
+
+## Modelos compartidos
+
+El paquete `models` contiene las clases reutilizables por las
+diferentes estructuras de datos.
+
+```java
+public record Person(int id, String name, int age) {}
+```
+
+[Diagrama UML de Persona]
+
+![alt text](../assets/image.png)
+
+## Material de referencia
+
+- [Pilas en Java](https://pablot18.github.io/icc-mat-estructura_datos/03-data-structures/3.1.1-stacks/java/index.html)
