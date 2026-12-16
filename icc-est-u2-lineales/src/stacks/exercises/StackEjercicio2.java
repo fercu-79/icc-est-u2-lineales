@@ -5,8 +5,8 @@ import java.util.Deque;
 
 public class StackEjercicio2 {
 
-    // Logica de Procesamiento
-    // Implementar un reversr(String text)
+    // Logica de procesamiento
+    // Implementa un metodo para esta logica
     public static class InversorTexto{
         
         // Pila LIFO
@@ -94,7 +94,7 @@ public class StackEjercicio2 {
         String t4 = "Pilas2026";
         String r4 = registro3.reverse(t4);
 
-        System.out.println("Caso 4 :\t" + t4 + " -> \t" + r4
+        System.out.println("Caso 4 (extra) :\t" + t4 + " -> \t" + r4
             + " | Tamaño final :\t" + registro4.size());
 
         

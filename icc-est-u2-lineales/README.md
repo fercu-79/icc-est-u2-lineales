@@ -16,18 +16,22 @@ src/
 ├── App.java
 ├── models/
 │   └── Persona.java
-├── stacks/
-│   ├── StacksEjemplos.java
-│   ├── demos/
-│   │   ├── StacksDemos.java
-│   │   ├── StackDemo1.java
-        ├── StackDemo2.java
-│   │   └── StackDemo3.java
-│   └── exercises/
-│       ├── StacksEjercicios.java
-│       ├── StackEjercicio1.java
-│       └── ...
-└── .gitignore
+└── stacks/
+    ├── StacksEjemplos.java
+    ├── demos/
+    │   ├── StacksDemos.java
+    │   ├── StackDemo1.java
+    │   ├── StackDemo2.java
+    │   └── StackDemo3.java
+    └── exercises/
+        ├── StacksEjercicios.java
+        ├── StackEjercicio1.java
+        ├── StackEjercicio2.java
+        ├── StackEjercicio3.java
+        ├── StackEjercicio5.java
+        ├── StackEjercicio6.java
+        ├── StackEjercicio7.java
+        └── StackEjercicio9.java
 ```
 
 ## Componentes
@@ -59,7 +63,7 @@ El paquete `models` contiene las clases reutilizables por las
 diferentes estructuras de datos.
 
 ```java
-public record Person(int id, String name, int age) {}
+public record Persona(int id, String name, int age) {}
 ```
 
 [Diagrama UML de Persona]
@@ -68,12 +72,26 @@ public record Person(int id, String name, int age) {}
 
 ## Demostraciones Guiadas
 
-Implementaciones en `scr/stacks/demos/` coordinar por `StacksDemos` e invocadas desde `App`: 
+Implementaciones en `src/stacks/demos/` coordinadas por `StacksDemos` e invocadas desde `App`: 
 
 - **`StackDemo1.java`**: Validación de delimitadores.
 - **`StackDemo2.java`**: Inversión del orden de palabras.
-- **`StackDemo3.java`**: Evalución de expresiones posfijas.
+- **`StackDemo3.java`**: Evaluación de expresiones posfijas.
 - **`StacksDemos.java`**: Clase coordinadora que ejecuta `run()` de cada demostración desde su constructor.
+
+## Ejercicios Prácticos
+
+Implementaciones en `src/stacks/exercises/` coordinadas por `StacksEjercicios` e invocadas desde `App`: 
+
+- **`StackEjercicio1.java`**: Registro de números.
+- **`StackEjercicio2.java`**: Inversión de caracteres.
+- **`StackEjercicio3.java`**: Extracción de los últimos k elementos.
+- **`StackEjercicio5.java`**: Conversión decimal a binario.
+- **`StackEjercicio6.java`**: Copia independiente de una pila.
+- **`StackEjercicio7.java`**: Eliminación de un valor.
+- **`StackEjercicio9.java`**: Pila con consulta del mínimo.
+- **`StacksEjercicios.java`**: Clase coordinadora que ejecuta `run()` de cada ejercicio desde su constructor.
+
 
 ## Material de referencia
 

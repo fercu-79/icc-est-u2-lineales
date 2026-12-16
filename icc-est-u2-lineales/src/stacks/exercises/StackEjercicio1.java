@@ -4,8 +4,8 @@ import java.util.Deque;
 
 public class StackEjercicio1 {
 
-    // Logica de Procesamiento
-    // Implementar un registro de enteros
+    // Logica de procesamiento
+    // Implementa un metodo para esta logica
     public static class RegistroEnteros {
 
         // Pila LIFO

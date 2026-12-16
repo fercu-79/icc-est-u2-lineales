@@ -8,8 +8,9 @@ import java.util.Deque;
 public class StackEjercicio3 {
     
     // Logica de procesamiento
-    // Implementa un metodo que reciba pila
+    // Implementa un metodo para esta logica
     public static class ExtractorElementos{
+        
         // Retira hasta k elementos de la pila y los devuelve en orden de extraccioón
         public int[] extraerUltimos(Deque<Integer> pila, int k) {
             if(pila == null || k <= 0 || pila.isEmpty()){
@@ -74,7 +75,7 @@ public class StackEjercicio3 {
         int k4 = 3;
         int[] res4 = extractor.extraerUltimos(pila4, k4);
 
-        System.out.println("Caso 4 :\tRetorno = " + Arrays.toString(res4)
+        System.out.println("Caso 4 (extra) :\tRetorno = " + Arrays.toString(res4)
             + " | Tamaño final :\t" + pila4.size());
 
         

@@ -7,7 +7,7 @@ import java.util.Deque;
 public class StackEjercicio6 {
 
     // Logica de procesamiento
-    // Implementa un metodo que reciba una pila de enteros
+    // Implementa un metodo para esta logica
     public static class CopiadorPila{
 
         // Crear un copia independiente con el mismo orden LIFO
@@ -82,7 +82,7 @@ public class StackEjercicio6 {
             copia4.pop();
         }
 
-        System.out.println("Caso 4 :\tOriginal = " + orig4
+        System.out.println("Caso 4 (extra) :\tOriginal = " + orig4
             + " | Copia = " + copia4
             + " | Tamaño final :\t" + orig4.size());
     }

@@ -7,7 +7,7 @@ import java.util.Deque;
 public class StackEjercicio5 {
 
     // Logica de procesamiento
-    // Implementa un metodo que convierta entero no negativo a binario
+    // Implementa un metodo para esta logica
     public static class ConvertidorBinario{
 
         // Pila LIFO
@@ -81,7 +81,7 @@ public class StackEjercicio5 {
         int n4 = 25;
         String b4 = conv4.convertirABinario(n4);
 
-        System.out.println("Caso 4 :\t" + n4 + " ->\t" + b4
+        System.out.println("Caso 4 (extra) :\t" + n4 + " ->\t" + b4
             + " | Tamaño final :\t" + conv4.size());
         
     }
