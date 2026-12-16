@@ -1,10 +1,5 @@
 package stacks.exercises;
 
-import stacks.exercises.StackEjercicio1;
-import stacks.exercises.StackEjercicio2;
-import stacks.exercises.StackEjercicio3;
-import stacks.exercises.StackEjercicio5;
-import stacks.exercises.StackEjercicio6;
 
 
 public class StacksEjercicios {
