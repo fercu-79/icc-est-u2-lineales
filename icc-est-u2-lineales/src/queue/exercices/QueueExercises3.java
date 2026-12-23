@@ -43,7 +43,7 @@ public class QueueExercises3 {
         if( queue1.isEmpty()){
             return;
         }
-        // Optimizar mi codigo
+        // Optimizar mi codigo.
         i = i % queue1.size();
         for(int  j = 0; j < i; j++){
             queue1.offer(queue1.poll());
